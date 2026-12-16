@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#253852">
+<title>READQUEST ADVENTURES</title>
+<link rel="stylesheet" href="styles.css">
+<script src="content.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a href="#home" class="brand" aria-label="ReadQuest home"><span class="brand-icon">R<span>Q</span></span><span>ReadQuest<small>READ. THINK. LEVEL UP.</small></span></a>
+    <nav aria-label="Main navigation">
+      <button data-view="home" class="nav active"><span class="nav-icon">⌂</span> Adventure</button>
+      <button data-view="levels" class="nav"><span class="nav-icon">▤</span> Level map</button>
+      <button data-view="progress" class="nav"><span class="nav-icon">◈</span> My progress</button>
+      <button data-view="teachers" class="nav"><span class="nav-icon">▧</span> Teacher report</button>
+    </nav>
+    <div class="side-bottom"><div class="mini-card"><span class="mini-label">YOUR READING JOURNEY</span><div class="mini-count"><span id="sideMastered">0</span><small> / 24 missions</small></div><div class="meter"><span id="sideBar"></span></div><p>One passage at a time.</p></div><small class="side-note">Original reading practice<br>Inspired by EIKEN level progression</small></div>
+  </aside>
+  <div class="body">
+    <header class="topbar"><button class="mobile-brand" data-view="home" aria-label="ReadQuest home"><span class="brand-icon">RQ</span> ReadQuest</button><div class="crumb" id="crumb">Your adventure</div><div class="top-actions"><span class="xp-pill" title="Experience points"><span>✦</span> <strong id="topXP">0</strong> XP</span><button class="profile" id="profileBtn" aria-label="Edit learner nickname"><span id="avatar">A</span><span id="profileName">Explorer</span></button></div></header>
+    <main id="main" tabindex="-1"><div id="view"></div></main>
+    <footer>ReadQuest · Independent learning resource. Not affiliated with EIKEN. <span>Progress is saved on this device.</span></footer>
+  </div>
+</div>
+<dialog id="profileDialog"><form method="dialog"><button class="close" value="cancel" aria-label="Close">×</button><h2>Your explorer name</h2><p>Use a nickname, not your full name. It stays on this device.</p><label for="nickname">Nickname</label><input id="nickname" maxlength="24" autocomplete="off" placeholder="Explorer"><div class="dialog-actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn primary" id="saveName" value="save">Save name</button></div></form></dialog>
+<dialog id="confirmDialog"><form method="dialog"><h2 id="confirmTitle">Leave this mission?</h2><p id="confirmText">Your unfinished answers will not be saved.</p><div class="dialog-actions"><button class="btn secondary" value="cancel">Keep going</button><button class="btn primary" value="confirm" id="confirmYes">Leave mission</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>This game requires JavaScript. Please enable it to continue.</noscript>
+</body>
+</html>
